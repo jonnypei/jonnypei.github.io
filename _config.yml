@@ -229,7 +229,9 @@ plugins:
   - jekyll-toc
   - jekyll-twitter-plugin
   - jemoji
-
+  - jekyll-gist
+  - jekyll-include-cache
+  
 # Sitemap settings
 defaults:
   - scope:
