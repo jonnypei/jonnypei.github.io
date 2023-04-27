@@ -16,7 +16,7 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
 ---
 
-[WEBSITE UNDER CONSTRUCTION]
+**[WEBSITE UNDER CONSTRUCTION]**
 
 Hi! I am an undergraduate at UC Berkeley studying EECS and Statistics. I'm currently contributing to research projects in natural language processing and programming languages. 
 
