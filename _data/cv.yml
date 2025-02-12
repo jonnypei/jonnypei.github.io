@@ -6,7 +6,7 @@
     # - name: Date of Birth
     #   value: 14th March 1879
     - name: Languages
-      value: English, Chinese
+      value: English, Mandarin, Spanish 
 
 - title: Education
   type: time_table
@@ -35,10 +35,10 @@
       institution: UC Berkeley EECS
       year: 2021-Present
       description:
-        - Fall 2021: CS 70 AI
-        - Spring 2022: CS 170 Reader
-        - Fall 2022: CS 170 UGSI/TA
-        - Spring 2023: CS 170 UGSI/TA
+        - "Fall 2021: CS 70 AI"
+        - "Spring 2022: CS 170 Reader"
+        - "Fall 2022: CS 170 UGSI/TA"
+        - "Spring 2023: CS 170 UGSI/TA"
     - title: Software Engineer Intern
       institution: Meta Platforms, Inc.
       year: Summer 2022
